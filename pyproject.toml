@@ -10,6 +10,7 @@ dependencies = [
     "delta-spark",
     "boto3",
     "s3fs",
+    "kafka-python",
 ]
 
 
